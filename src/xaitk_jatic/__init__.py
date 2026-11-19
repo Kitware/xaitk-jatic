@@ -21,7 +21,7 @@ else:
     warnings.warn(
         "`xaitk-jatic` has been deprecated and will fail to import on"
         " 2027/02/01. Please switch to using `xaitk-saliency.interop.maite`"
-        " (`xaitk-saliency` v0.20.0+)",
+        " (`xaitk-saliency` v0.16.0+)",
         DeprecationWarning,
         stacklevel=2,
     )
