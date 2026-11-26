@@ -8,11 +8,14 @@
 
 # DEPRECATED
 
-The `xaitk-jatic` package is deprecated and will fail to import on **2027/02/01**.
-All supported functionality has been integrated into the core [`xaitk-saliency`](https://github.com/XAITK/xaitk-saliency) package (v0.16.0) under `xaitk_saliency.interop.maite`. Please migrate to the `xaitk-saliency` package as soon as possible.
+The `xaitk-jatic` package is deprecated and will fail to import on
+**2027/02/01**. All supported functionality has been integrated into the core
+[`xaitk-saliency`](https://github.com/XAITK/xaitk-saliency) package (v0.16.0)
+under `xaitk_saliency.interop.maite`. Please migrate to the `xaitk-saliency`
+package as soon as possible.
 
-> [!WARNING]
-> Support for `sal_on_coco_dets` has been dropped; there is no public replacement in `xaitk-saliency`.
+> [!WARNING] Support for `sal_on_coco_dets` has been dropped; please update to
+> the new `xaitk_saliency.interop.maite.utils.sal_on_dets`.
 
 # XAITK JATIC Integrations
 
