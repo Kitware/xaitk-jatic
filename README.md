@@ -15,7 +15,7 @@ under `xaitk_saliency.interop.maite`. Please migrate to the `xaitk-saliency`
 package as soon as possible.
 
 > [!WARNING] Support for `sal_on_coco_dets` has been dropped; please update to
-> the new `xaitk_saliency.interop.maite.utils.sal_on_dets`.
+> the `sal-on-od-dets` command provided by `xaitk-saliency[tools]`.
 
 # XAITK JATIC Integrations
 
