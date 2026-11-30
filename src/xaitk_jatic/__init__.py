@@ -84,8 +84,3 @@ else:
             target = target_mod
 
         setattr(parent, parts[-1], target)
-
-    # Preserve legacy kwcoco availability flag for object_detection.dataset
-    sys.modules["xaitk_jatic.interop.object_detection.dataset"].is_usable = (  # type: ignore
-        importlib.util.find_spec("kwcoco") is not None
-    )
