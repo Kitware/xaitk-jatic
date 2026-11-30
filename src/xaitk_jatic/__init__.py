@@ -15,12 +15,12 @@ if datetime.now() > datetime(2027, 2, 1):
     sys.exit(
         "*\n*** Please install the `xaitk-saliency` package. `xaitk-jatic` has"
         " been deprecated and functionality has been moved to"
-        " `xaitk-saliency.interop.maite` (`xaitk-saliency` v0.16.0+).",
+        " `xaitk_saliency.interop.maite` (`xaitk-saliency` v0.16.0+).",
     )
 else:
     warnings.warn(
         "`xaitk-jatic` has been deprecated and will fail to import on"
-        " 2027/02/01. Please switch to using `xaitk-saliency.interop.maite`"
+        " 2027/02/01. Please switch to using `xaitk_saliency.interop.maite`"
         " (`xaitk-saliency` v0.16.0+)",
         DeprecationWarning,
         stacklevel=2,
