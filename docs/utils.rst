@@ -2,14 +2,6 @@
 Utils
 #####
 
-----------------------------------
-Saliency Generation CLI Entrypoint
-----------------------------------
-
-.. click:: xaitk_jatic.utils.bin.sal_on_coco_dets:sal_on_coco_dets
-    :prog: sal-on-coco-dets
-    :nested: full
-
 -----------------------------
 Saliency Computation function
 -----------------------------

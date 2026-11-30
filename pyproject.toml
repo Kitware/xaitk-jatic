@@ -106,8 +106,6 @@ papermill = ">=2.4.0"
 pyright = {version=">=1.1.320",extras=["nodejs"]}
 jupytext = ">=1.16.7"
 
-[tool.poetry.scripts]
-sal-on-coco-dets = "xaitk_jatic.utils.bin.sal_on_coco_dets:sal_on_coco_dets"
 
 [tool.poetry.plugins."smqtk_plugins"]
 
