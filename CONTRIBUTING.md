@@ -69,8 +69,6 @@ When adding or modifying Jupyter Notebooks:
 
    - Ensure notebooks are part of the CI workflow and executable within its
      environment.
-   - Add references to `.gitlab-ci/.gitlab-test.yml` and to
-     `tests/examples/test_notebooks.py`.
 
 2. **Execution Requirements**
 
