@@ -29,7 +29,7 @@ description = "Integration package to support interfacing, implementation and ex
 [tool.poetry.dependencies]
 python = ">=3.10,<3.15"
 
-xaitk-saliency = ">=0.14.1"
+xaitk-saliency = "^0.16.0"
 maite = "^0.9.2"
 setuptools = "<82.0.0"
 scipy = [
@@ -106,8 +106,6 @@ papermill = ">=2.4.0"
 pyright = {version=">=1.1.320",extras=["nodejs"]}
 jupytext = ">=1.16.7"
 
-[tool.poetry.scripts]
-sal-on-coco-dets = "xaitk_jatic.utils.bin.sal_on_coco_dets:sal_on_coco_dets"
 
 [tool.poetry.plugins."smqtk_plugins"]
 
